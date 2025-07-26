@@ -25,3 +25,4 @@
 .docker/setup/.done
 
 __debug_bin
+// Commit 2: Setup Go project structure
