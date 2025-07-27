@@ -59,3 +59,5 @@ services:
 networks:
   ecommerce:
     driver: bridge
+
+// Commit 4: Create main application entry point
