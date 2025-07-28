@@ -22,3 +22,5 @@ FROM alpine as web
 WORKDIR /
 COPY --from=builder /build/cmd/web/webapp /
 ENTRYPOINT /webapp
+
+// Commit 9: Add PostgreSQL integration
