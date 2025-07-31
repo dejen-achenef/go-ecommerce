@@ -7,3 +7,5 @@ integration:
 
 openapi-docs:
 	@swag init -g ./cmd/web/main.go
+
+// Commit 12: Add JWT token support
