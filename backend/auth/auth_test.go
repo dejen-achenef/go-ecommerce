@@ -131,3 +131,5 @@ func randomPassword() (pass string) {
 
 	return
 }
+
+// Commit 14: Create user registration flow
