@@ -44,3 +44,5 @@ func (m boundedContext) MuxRegister(r *mux.Router) {
 	r.HandleFunc("/api/v1/auth/logout", m.httpHandler.Logout).Methods("DELETE")
 	r.HandleFunc("/api/v1/auth/logout", https.EmptyHandler).Methods("OPTIONS")
 }
+
+// Commit 15: Add email verification
