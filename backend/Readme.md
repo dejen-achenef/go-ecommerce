@@ -43,3 +43,5 @@ You can configure the PostgreSQL connection string by changing env variables:
  - `POSTGRES_PORT`
  - `POSTGRES_USER`
  - `POSTGRES_DB`
+
+// Commit 13: Implement password hashing
