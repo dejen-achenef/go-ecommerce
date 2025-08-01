@@ -38,3 +38,5 @@ func (p authStoragePostgres) Find(ctx context.Context, email string) (Customer, 
 
 	return c, nil
 }
+
+// Commit 19: Implement user roles and permissions
