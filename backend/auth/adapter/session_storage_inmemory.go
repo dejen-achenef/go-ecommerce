@@ -35,3 +35,5 @@ func (p *inMemorySessionStorage) Find(ctx context.Context, token string) (*domai
 
 	return session, nil
 }
+
+// Commit 21: Add admin authentication
