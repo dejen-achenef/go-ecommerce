@@ -8,3 +8,5 @@ type Customer struct {
 	Username     string
 	PasswordHash string
 }
+
+// Commit 20: Create admin dashboard
