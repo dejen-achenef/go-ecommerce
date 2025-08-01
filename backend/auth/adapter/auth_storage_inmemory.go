@@ -39,3 +39,5 @@ func (i *inMemory) Find(ctx context.Context, email string) (Customer, error) {
 
 	return customer, nil
 }
+
+// Commit 18: Add account settings
