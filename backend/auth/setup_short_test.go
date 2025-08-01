@@ -8,3 +8,5 @@ func init() {
 	authStorage = adapter.NewInMemoryAuthStorage()
 	sessStorage = adapter.NewInMemorySessionStorage()
 }
+
+// Commit 17: Create user profile management
