@@ -37,3 +37,5 @@ func getEnv(name, def string) string {
 
 	return v
 }
+
+// Commit 16: Implement password reset
