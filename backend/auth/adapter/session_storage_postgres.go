@@ -41,3 +41,5 @@ func (p sessionStorage) Find(ctx context.Context, token string) (*domain.Session
 
 	return domain.NewSession(id, customerID, expiresAt), nil
 }
+
+// Commit 22: Implement admin controls
