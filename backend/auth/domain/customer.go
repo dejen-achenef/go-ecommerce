@@ -22,3 +22,5 @@ func NewCustomer(email string) *Customer {
 func (c Customer) Email() string {
 	return c.email
 }
+
+// Commit 24: Add product categories
