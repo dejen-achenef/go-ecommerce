@@ -20,3 +20,5 @@ type authService interface {
 func NewHTTP(auth authService) HTTP {
 	return HTTP{auth: auth}
 }
+
+// Commit 27: Add SKU management
