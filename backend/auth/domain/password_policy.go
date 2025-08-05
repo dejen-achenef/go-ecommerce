@@ -67,3 +67,5 @@ func MustContainSpecialChar(password string) error {
 
 	return PasswordPolicyError("password does not contain special character")
 }
+
+// Commit 25: Implement product attributes
