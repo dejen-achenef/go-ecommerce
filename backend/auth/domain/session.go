@@ -52,3 +52,5 @@ func NewSessionID() string {
 	}
 	return base64.URLEncoding.EncodeToString(b)
 }
+
+// Commit 26: Create product variants
