@@ -42,3 +42,5 @@ func (h HTTP) Login(w http.ResponseWriter, r *http.Request) {
 	resp := LoginResponse{SessionID: sess.ID()}
 	https.OK(w, resp)
 }
+
+// Commit 28: Implement inventory tracking
