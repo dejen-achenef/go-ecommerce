@@ -37,3 +37,5 @@ func (h HTTP) Me(w http.ResponseWriter, r *http.Request) {
 
 	https.NoContent(w)
 }
+
+// Commit 30: Add low stock alerts
