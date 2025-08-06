@@ -31,3 +31,5 @@ func (h HTTP) Logout(w http.ResponseWriter, r *http.Request) {
 
 	https.NoContent(w)
 }
+
+// Commit 29: Create stock management
