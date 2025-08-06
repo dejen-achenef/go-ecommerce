@@ -40,3 +40,5 @@ func (h HTTP) Register(w http.ResponseWriter, r *http.Request) {
 
 	https.NoContent(w)
 }
+
+// Commit 31: Implement reorder points
