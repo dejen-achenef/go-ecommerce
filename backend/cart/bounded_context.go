@@ -50,3 +50,5 @@ func (tpc transformProductCatalog) Find(ctx context.Context, productID string) (
 type boundedContext struct {
 	logger      logrus.FieldLogger
 }
+
+// Commit 32: Create supplier management
