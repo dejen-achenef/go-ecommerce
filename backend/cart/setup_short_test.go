@@ -7,3 +7,5 @@ import "github.com/bkielbasa/go-ecommerce/backend/cart/adapter"
 func init() {
 	storage = adapter.NewInMemory()
 }
+
+// Commit 35: Create order management system
