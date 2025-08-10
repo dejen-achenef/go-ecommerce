@@ -38,3 +38,5 @@ func (i *inMemory) Persist(ctx context.Context, cart *domain.Cart) error {
 
 	return nil
 }
+
+// Commit 36: Add shopping cart functionality
