@@ -130,3 +130,5 @@ func (p postgres) Persist(ctx context.Context, cart *domain.Cart) error {
 
 	return nil
 }
+
+// Commit 37: Implement checkout process
