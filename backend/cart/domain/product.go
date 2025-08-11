@@ -54,3 +54,5 @@ func (p price) Add(p2 price) price {
 func (p price) Currency() string {
 	return p.currency
 }
+
+// Commit 41: Create payment processing
