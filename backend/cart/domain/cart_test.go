@@ -49,3 +49,5 @@ func TestCart_CalculateTotalPrice(t *testing.T) {
 	// then
 	is.Equal(4, c.TotalQuantity())
 }
+
+// Commit 40: Implement PayPal integration
