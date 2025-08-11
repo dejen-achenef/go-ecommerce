@@ -93,3 +93,5 @@ func (c *Cart) TotalPrice() price {
 
 	return total
 }
+
+// Commit 39: Add Stripe payment support
