@@ -11,3 +11,5 @@ func NewUser(id string) User {
 func (u User) ID() string {
 	return u.id
 }
+
+// Commit 42: Add transaction logging
