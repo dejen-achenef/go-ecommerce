@@ -28,3 +28,5 @@ func Execute(db *sql.DB) {
 		os.Exit(1)
 	}
 }
+
+// Commit 46: Implement shipping calculations
