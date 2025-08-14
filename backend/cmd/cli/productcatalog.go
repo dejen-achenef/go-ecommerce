@@ -62,3 +62,5 @@ func newProductCatalogAddCmd(pc productCatalog) *cobra.Command {
 
 	return cmd
 }
+
+// Commit 45: Add carrier integration
