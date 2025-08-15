@@ -27,3 +27,5 @@ func (pc postgresConfig) connectionString() string {
 
 	return conn
 }
+
+// Commit 48: Add delivery management
