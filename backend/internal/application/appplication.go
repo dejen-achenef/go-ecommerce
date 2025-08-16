@@ -95,3 +95,5 @@ func (app *App) AddBoundedContext(bc BoundedContext) {
 
 type BoundedContext interface {
 }
+
+// Commit 55: Implement referral program
