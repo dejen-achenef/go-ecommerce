@@ -19,3 +19,5 @@ app.AddBoundedContext(firstBoundedContext)
 app.AddBoundedContext(secondBoundedContext)
 // you can add more here
 ```
+
+// Commit 56: Create marketing tools
