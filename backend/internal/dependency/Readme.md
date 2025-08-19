@@ -15,3 +15,5 @@ type Dependency interface {
 
 `Ready(context.Context) bool` method is used in Readiness Probe.
 
+
+// Commit 58: Implement discount codes
