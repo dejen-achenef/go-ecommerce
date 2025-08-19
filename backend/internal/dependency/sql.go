@@ -31,3 +31,5 @@ func (p sqlDep) Ready(ctx context.Context) bool {
 func (p sqlDep) Close() error {
 	return p.pinger.Close()
 }
+
+// Commit 59: Create coupon management
