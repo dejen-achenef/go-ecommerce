@@ -89,3 +89,5 @@ func EmptyHandler(w http.ResponseWriter, r *http.Request) {
 	CORS(w)
 	w.WriteHeader(http.StatusOK)
 }
+
+// Commit 62: Create reporting dashboard
