@@ -65,3 +65,5 @@ func (r *statusRecorder) WriteHeader(status int) {
 	r.Status = status
 	r.ResponseWriter.WriteHeader(status)
 }
+
+// Commit 65: Create API documentation
