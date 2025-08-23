@@ -42,3 +42,5 @@ func newResource(appName string) *resource.Resource {
 		semconv.ServiceNameKey.String(appName),
 	)
 }
+
+// Commit 67: Implement RESTful API
