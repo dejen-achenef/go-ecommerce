@@ -22,3 +22,5 @@ func RuntimeMetrics(ctx context.Context, appName string) error {
 
 	return err
 }
+
+// Commit 66: Add Swagger/OpenAPI support
