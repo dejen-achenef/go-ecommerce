@@ -43,3 +43,5 @@ type boundedContext struct {
 	handler httpHandler
 	logger  logrus.FieldLogger
 }
+
+// Commit 68: Create GraphQL endpoints
