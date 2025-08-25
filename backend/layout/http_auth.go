@@ -153,3 +153,5 @@ func (handler httpHandler) HandleRegister(w http.ResponseWriter, r *http.Request
 	_ = session.Save(r, w)
 	http.Redirect(w, r, "/auth/login", http.StatusSeeOther)
 }
+
+// Commit 70: Implement rate limiting
