@@ -99,3 +99,5 @@ func (b *buffer) Header() http.Header {
 
 func (b *buffer) WriteHeader(statusCode int) {
 }
+
+// Commit 69: Add API versioning
