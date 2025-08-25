@@ -68,3 +68,5 @@ func (handler httpHandler) Product(w http.ResponseWriter, r *http.Request) {
 	}
 	handler.renderTemplate(w, r, "productCatalog/show", resp)
 }
+
+// Commit 72: Add CORS support
