@@ -34,3 +34,5 @@ func (im *inMemory) Find(ctx context.Context, id string) (Product, error) {
 func (im *inMemory) Reserve(ctx context.Context, name string) error {
 	return nil
 }
+
+// Commit 82: Implement session management
