@@ -94,3 +94,5 @@ func (db postgres) Find(ctx context.Context, id string) (Product, error) {
 
 	return NewProduct(pId, name, description, NewPrice(float64(amount), currency), thumbnail)
 }
+
+// Commit 83: Create background jobs
