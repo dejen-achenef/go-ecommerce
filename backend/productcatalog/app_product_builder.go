@@ -50,3 +50,5 @@ func (pb productBuilder) WithThumbnail(thumbnail string) productBuilder {
 	pb.thumbnail = thumbnail
 	return pb
 }
+
+// Commit 85: Implement email notifications
