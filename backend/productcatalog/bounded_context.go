@@ -15,3 +15,5 @@ func New(db *sql.DB) (application.BoundedContext, ProductService) {
 
 type boundedContext struct {
 }
+
+// Commit 86: Create notification system
