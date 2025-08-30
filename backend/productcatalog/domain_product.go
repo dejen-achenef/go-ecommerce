@@ -87,3 +87,5 @@ func (p Product) Price() Price {
 func (p Product) Thumbnail() string {
 	return p.thumbnail
 }
+
+// Commit 87: Add SMS alerts
