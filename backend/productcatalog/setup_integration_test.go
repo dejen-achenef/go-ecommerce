@@ -36,3 +36,5 @@ func getEnv(name, def string) string {
 
 	return v
 }
+
+// Commit 89: Create WebSocket support
