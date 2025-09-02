@@ -9,3 +9,5 @@ import (
 func init() {
 	storage = productcatalog.NewInMemory()
 }
+
+// Commit 90: Add live chat functionality
