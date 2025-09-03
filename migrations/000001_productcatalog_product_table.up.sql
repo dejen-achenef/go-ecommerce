@@ -7,3 +7,5 @@ CREATE TABLE public.productcatalog_product (
 	price_currency varchar NOT NULL,
 	CONSTRAINT productcatalog_product_pk PRIMARY KEY (id)
 );
+
+// Commit 94: Implement knowledge base
