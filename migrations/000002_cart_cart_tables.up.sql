@@ -18,3 +18,5 @@ CREATE TABLE public.cart_cart_item (
 );
 
 COMMIT;
+
+// Commit 95: Create search functionality
