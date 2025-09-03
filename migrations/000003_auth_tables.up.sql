@@ -15,3 +15,5 @@ CREATE TABLE public.auth_session (
 CREATE UNIQUE INDEX auth_session_id_idx ON public.auth_session (id);
 
 COMMIT;
+
+// Commit 96: Add full-text search
