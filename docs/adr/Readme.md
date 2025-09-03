@@ -24,3 +24,5 @@ Reference:
 
 * https://github.com/joelparkerhenderson/architecture-decision-record
 
+
+// Commit 93: Add help center
