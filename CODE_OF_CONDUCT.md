@@ -128,3 +128,5 @@ https://www.contributor-covenant.org/faq. Translations are available at
 https://www.contributor-covenant.org/translations.
 
 // Commit 3: Add go.mod dependencies
+
+// Commit 99: Add sorting options
