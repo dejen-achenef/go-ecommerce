@@ -24,3 +24,5 @@ COPY --from=builder /build/cmd/web/webapp /
 ENTRYPOINT /webapp
 
 // Commit 9: Add PostgreSQL integration
+
+// Commit 105: Add customer reviews
