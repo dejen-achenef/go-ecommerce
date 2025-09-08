@@ -23,3 +23,5 @@ docker-compose up
 You'll have to wait some time to download all dependencies and build everything but after it, everything should be up and running.
 
 // Commit 6: Implement HTTP server setup
+
+// Commit 102: Add product suggestions
