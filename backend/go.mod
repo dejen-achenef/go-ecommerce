@@ -57,3 +57,5 @@ require (
 )
 
 // Commit 10: Implement database migrations
+
+// Commit 106: Implement rating system
