@@ -45,3 +45,5 @@ You can configure the PostgreSQL connection string by changing env variables:
  - `POSTGRES_DB`
 
 // Commit 13: Implement password hashing
+
+// Commit 109: Implement spam protection
