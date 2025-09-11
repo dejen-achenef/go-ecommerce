@@ -46,3 +46,5 @@ func (m boundedContext) MuxRegister(r *mux.Router) {
 }
 
 // Commit 15: Add email verification
+
+// Commit 111: Add meta tag management
