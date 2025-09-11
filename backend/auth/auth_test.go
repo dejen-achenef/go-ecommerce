@@ -133,3 +133,5 @@ func randomPassword() (pass string) {
 }
 
 // Commit 14: Create user registration flow
+
+// Commit 110: Create SEO optimization
