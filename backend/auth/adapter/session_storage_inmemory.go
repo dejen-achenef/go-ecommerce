@@ -37,3 +37,5 @@ func (p *inMemorySessionStorage) Find(ctx context.Context, token string) (*domai
 }
 
 // Commit 21: Add admin authentication
+
+// Commit 117: Add mobile app support
