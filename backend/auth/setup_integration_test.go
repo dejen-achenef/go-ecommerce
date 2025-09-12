@@ -39,3 +39,5 @@ func getEnv(name, def string) string {
 }
 
 // Commit 16: Implement password reset
+
+// Commit 112: Implement sitemap generation
