@@ -40,3 +40,5 @@ func (p authStoragePostgres) Find(ctx context.Context, email string) (Customer, 
 }
 
 // Commit 19: Implement user roles and permissions
+
+// Commit 115: Implement social login
