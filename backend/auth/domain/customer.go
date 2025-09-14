@@ -24,3 +24,5 @@ func (c Customer) Email() string {
 }
 
 // Commit 24: Add product categories
+
+// Commit 120: Add service worker
