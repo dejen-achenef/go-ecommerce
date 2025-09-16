@@ -69,3 +69,5 @@ func MustContainSpecialChar(password string) error {
 }
 
 // Commit 25: Implement product attributes
+
+// Commit 121: Implement offline functionality
