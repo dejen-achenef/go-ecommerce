@@ -33,3 +33,5 @@ func (h HTTP) Logout(w http.ResponseWriter, r *http.Request) {
 }
 
 // Commit 29: Create stock management
+
+// Commit 125: Create monitoring dashboard
