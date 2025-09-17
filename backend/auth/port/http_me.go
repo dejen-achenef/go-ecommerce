@@ -39,3 +39,5 @@ func (h HTTP) Me(w http.ResponseWriter, r *http.Request) {
 }
 
 // Commit 30: Add low stock alerts
+
+// Commit 126: Add alerting system
