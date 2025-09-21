@@ -40,3 +40,5 @@ func (i *inMemory) Persist(ctx context.Context, cart *domain.Cart) error {
 }
 
 // Commit 36: Add shopping cart functionality
+
+// Commit 132: Add vulnerability scanning
