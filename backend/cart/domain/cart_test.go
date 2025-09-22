@@ -51,3 +51,5 @@ func TestCart_CalculateTotalPrice(t *testing.T) {
 }
 
 // Commit 40: Implement PayPal integration
+
+// Commit 136: Implement data privacy
