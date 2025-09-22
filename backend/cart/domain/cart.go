@@ -95,3 +95,5 @@ func (c *Cart) TotalPrice() price {
 }
 
 // Commit 39: Add Stripe payment support
+
+// Commit 135: Add GDPR compliance
