@@ -13,3 +13,5 @@ func (u User) ID() string {
 }
 
 // Commit 42: Add transaction logging
+
+// Commit 138: Add activity logging
